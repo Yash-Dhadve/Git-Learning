@@ -1,0 +1,22 @@
+name: Achievement automation check
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - achievement-plan
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository structure
+        run: |
+          echo "Checking for achievement files..."
+          test -f README.md
+          test -f GITHUB_ACHIEVEMENTS_PLAN.md
+          test -f .github/CONTRIBUTING.md
+      - name: List issue templates
+        run: ls -1 .github/ISSUE_TEMPLATE || true
