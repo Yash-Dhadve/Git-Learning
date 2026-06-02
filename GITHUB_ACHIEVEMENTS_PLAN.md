@@ -4,33 +4,32 @@
 - GitHub username: `Yash-Dhadve`
 - Public repositories: 32
 - Public activity: mostly push events across own repos, one watch event, and repository creation.
-- Current public activity suggests strong authoring momentum but low public external collaboration data.
-- Achievements are not exposed publicly by GitHub API, so exact unlocked status cannot be verified remotely.
+- Confirmed unlocked achievements from screenshot: `YOLO`, `Quickdraw`, `Pull Shark`.
+- Achievements are not exposed publicly by GitHub API, so exact unlocked status for the rest cannot be verified remotely.
 
 ## Checklist
-### Likely unlocked or unknown
-- `Pull Shark` — unknown
-- `Pair Extraordinaire` — unknown
-- `Open Sourcerer` — unknown
-- `Quickdraw` — unknown
-- `YOLO` — unknown
-- `Galaxy Brain` — unknown
-- `Starstruck` — unknown
-- `Community Helper` — unknown
-- `Prolific Public Contributor` — unknown
-- `Dependabot-related achievements` — unknown
+### Confirmed unlocked
+- `Pull Shark`
+- `Quickdraw`
+- `YOLO`
+
+### Remaining target achievements
+- `Pair Extraordinaire`
+- `Open Sourcerer`
+- `Galaxy Brain`
+- `Starstruck`
+- `Community Helper`
+- `Prolific Public Contributor`
+- `Dependabot-related achievements`
 
 ### Target missing achievements
-1. Pull Shark
-2. Pair Extraordinaire
-3. Open Sourcerer
-4. Quickdraw
-5. YOLO
-6. Galaxy Brain
-7. Starstruck
-8. Community Helper
-9. Prolific Public Contributor
-10. Dependabot-related achievements
+1. Pair Extraordinaire
+2. Open Sourcerer
+3. Galaxy Brain
+4. Starstruck
+5. Community Helper
+6. Prolific Public Contributor
+7. Dependabot-related achievements
 
 ### Legacy / no-longer-obtainable achievements
 - `Arctic Code Vault Contributor` — legacy era badge no longer unlockable for new contributions.
